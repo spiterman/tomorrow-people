@@ -66,6 +66,55 @@ a:hover {
   top: 1rem;
 }
 
+.site-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(920px, calc(100% - 3rem));
+  margin: 0 auto;
+  padding: 1.15rem 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: riseIn 0.9s var(--ease) 0.05s forwards;
+}
+
+.site-nav__brand {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.site-nav__brand:hover {
+  color: #f0c078;
+}
+
+.site-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  font-family: var(--display);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.site-nav__links a {
+  color: var(--paper-dim);
+  text-decoration: none;
+}
+
+.site-nav__links a:hover {
+  color: var(--amber);
+}
+
 .hero {
   position: relative;
   min-height: 100svh;
@@ -250,6 +299,53 @@ a:hover {
   font-size: clamp(1.45rem, 3vw, 2rem);
 }
 
+.section--projects .project {
+  margin-top: 2.75rem;
+}
+
+.project__meta {
+  margin-bottom: 1rem;
+}
+
+.project h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--amber);
+}
+
+.project__tags {
+  margin: 0 !important;
+  font-family: var(--display);
+  font-size: 0.82rem !important;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal) !important;
+}
+
+.project__note {
+  margin-top: 1rem !important;
+  font-size: clamp(0.98rem, 1.5vw, 1.08rem) !important;
+  color: var(--fog) !important;
+}
+
+.project__actions {
+  margin-top: 1.75rem;
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+.project__links {
+  margin-top: 1.15rem !important;
+  font-size: 0.95rem !important;
+  color: var(--fog) !important;
+}
+
 .section--close {
   text-align: left;
   padding-bottom: clamp(5rem, 12vw, 8rem);
@@ -303,6 +399,7 @@ a:hover {
     scroll-behavior: auto;
   }
 
+  .site-nav,
   .brand,
   .hero h1,
   .lede,
@@ -321,6 +418,13 @@ a:hover {
 }
 
 @media (max-width: 640px) {
+  .site-nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding-top: 1rem;
+  }
+
   .hero__content {
     margin-bottom: 8vh;
     padding-top: 34vh;

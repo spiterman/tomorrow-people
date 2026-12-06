@@ -4,7 +4,7 @@ A simple marketing / landing site for **[Tomorrow People](https://medium.com/tom
 
 Tagline: **Be The Exception To The Rule.**
 
-The site introduces the initiative’s mission, the mindset of a Tomorrow Person, and two core themes from the Initiative essays (**Technologically Empowered**, **Universally Aware**), with a clear CTA back to the Medium publication.
+The site introduces the initiative’s mission, the mindset of a Tomorrow Person, two core themes from the Initiative essays (**Technologically Empowered**, **Universally Aware**), and a **Projects** section featuring open work such as **[PhoneVault](https://github.com/spiterman/PhoneVault)** (download + install links from its README / Netlify site), with a clear CTA back to the Medium publication.
 
 ## Stack
 
